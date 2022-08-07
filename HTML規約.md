@@ -71,7 +71,7 @@ HTML5を使用する。
 
 
 ## HTMLのバリデート
-「W3C HTML validator」などの検証ツールを使用して正確なHTMLを記述する。
+「[W3C HTML validator](https://validator.w3.org/)」などの検証ツールを使用して正確なHTMLを記述する。
 ```
 <!-- OK -->
 <!DOCTYPE html>
