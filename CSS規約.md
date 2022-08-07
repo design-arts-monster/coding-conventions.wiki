@@ -92,14 +92,14 @@ color: #eebbcc;
 ```
 /* OK */
 .test {
-  display: block;
-  height: 100px;
+	display: block;
+	height: 100px;
 }
 
 /* NG */
 .test {
-  display: block;
-  height: 100px
+	display: block;
+	height: 100px
 }
 ```
 
@@ -108,12 +108,12 @@ color: #eebbcc;
 ```
 /* OK */
 #video {
-  margin-top: 1em;
+	margin-top: 1em;
 }
 
 /* NG */
 #video{
-  margin-top: 1em;
+	margin-top: 1em;
 }
 ```
 
@@ -134,13 +134,13 @@ margin-top:1em;
 h1,
 h2,
 h3 {
-  font-weight: normal;
-  line-height: 1.2;
+	font-weight: normal;
+	line-height: 1.2;
 }
 
 /* NG */
 a:focus, a:active {
-  position: relative; top: 1px;
+	position: relative; top: 1px;
 }
 ```
 
@@ -148,12 +148,12 @@ a:focus, a:active {
 ルールとルールの間は常に1行開ける。
 ```
 html {
-  background: #fff;
+	background: #fff;
 }
 
 body {
-  margin: auto;
-  width: 50%;
+	margin: auto;
+	width: 50%;
 }
 ```
 
