@@ -81,12 +81,12 @@ let isFound = true;
 
 /* OK */
 function getName() {
-  return myName;
+	return myName;
 }
 
 /* NG: 変数と間違いやすい */
 function theName() {
-  return myName;
+	return myName;
 }
 ```
 
@@ -171,13 +171,13 @@ nullは、下記のケースで使う。
 let person = null;
 /* OK */
 function getPerson() {
-  return (condition)? new Person('Taketake'): null;
+	return (condition)? new Person('Taketake'): null;
 }
 
 /* OK */
 let person = getPerson();
 if (person !== null) {
-  doSomething();
+	doSomething();
 }
 ```
 
@@ -188,14 +188,14 @@ if (person !== null) {
 /* NG: 初期化されていない変数とテストしている */
 let person;
 if (person != null) {
-  doSomething();
+	doSomething();
 }
 
 /* NG: 引数が渡されたかをテストしている */
 function doSomething(arg1, arg2) {
-  if (arg2 != null) {
-    doSomethingElse();
-  }
+	if (arg2 != null) {
+		doSomethingElse();
+	}
 }
 ```
 
@@ -205,12 +205,12 @@ undefined は使わない。変数が宣言されているかどうかを利用�
 ```
 /* OK */
 if (typeof variable === 'undefined') {
-  doSomething();
+	doSomething();
 }
 
 /* NG: undefinedリテラルを使用 */
 if (variable === undefined) {
-  doSomething();
+	doSomething();
 }
 ```
 
