@@ -1,6 +1,6 @@
 # CSSのスタイル
 ## CSSのバリデート
-「[[W3C CSS validator](https://jigsaw.w3.org/css-validator/validator.html.ja)](https://jigsaw.w3.org/css-validator/validator.html.ja)」などの検証ツールを使用して正確なCSSを記述する。
+「[W3C CSS validator](https://jigsaw.w3.org/css-validator/validator.html.ja)」などの検証ツールを使用して正確なCSSを記述する。
 
 ## IDとクラスの命名
 IDとクラス名には意味のある名前を使うこと。表示名や不可解な名前ではなく、具体的な名前を付ける。
