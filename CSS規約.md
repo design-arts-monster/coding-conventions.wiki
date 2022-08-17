@@ -39,6 +39,66 @@ IDとクラス名には意味のある名前を使うこと。表示名や不可
 .atr {}
 ```
 
+## 疑似要素と疑似クラス
+疑似要素には `:` を2つ、擬似クラスには `:` を1つで記載する。
+```
+/* 擬似要素 */
+::after (:after)
+::before (:before)
+::cue (:cue)
+::first-letter (:first-letter)
+::first-line (:first-line)
+::selection
+::slotted()
+
+/* 擬似クラス */
+:active
+:checked
+:default
+:defined
+:disabled
+:drop 
+:empty
+:enabled
+:first
+:first-child
+:first-of-type
+:focus
+:focus-visible
+:focus-within
+:host
+:host()
+:hover
+:indeterminate
+:in-range
+:invalid
+:lang()
+:last-child
+:last-of-type
+:left
+:link
+:matches() 
+:not()
+:nth-child()
+:nth-last-child()
+:nth-last-of-type()
+:nth-of-type()
+:only-child
+:only-of-type
+:optional
+:out-of-range
+:placeholder-shown 
+:read-only
+:read-write
+:required
+:right
+:root
+:scope
+:target
+:valid
+:visited
+```
+
 ## タイプセレクター
 ID名とクラス名に不必要なタイプセレクターを付けない。
 ```
